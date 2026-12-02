@@ -1,0 +1,17 @@
+{
+  "name": "supersub-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "3.2.5",
+    "@sveltejs/kit": "2.15.0",
+    "svelte": "5.14.0",
+    "vite": "6.0.7"
+  }
+}
